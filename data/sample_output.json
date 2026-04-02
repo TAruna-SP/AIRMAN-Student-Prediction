@@ -1,0 +1,37 @@
+[
+  {
+    "student_id": "STD_042",
+    "risk_label": "critical",
+    "risk_score": 92,
+    "top_factors": ["Low Attendance", "High Missed Sessions", "Low Simulator Performance"],
+    "recommendation": "Immediate behavioral check-in required. Discuss external blockers or engagement."
+  },
+  {
+    "student_id": "STD_105",
+    "risk_label": "needs_attention",
+    "risk_score": 68,
+    "top_factors": ["Low Quiz Scores", "High Inactivity"],
+    "recommendation": "Schedule 1-on-1 technical review. Assign remedial training modules for checklist discipline."
+  },
+  {
+    "student_id": "STD_212",
+    "risk_label": "on_track",
+    "risk_score": 25,
+    "top_factors": [],
+    "recommendation": "No immediate intervention required. Continue monitoring progress."
+  },
+  {
+    "student_id": "STD_333",
+    "risk_label": "critical",
+    "risk_score": 88,
+    "top_factors": ["Low Attendance", "Low Simulator Performance"],
+    "recommendation": "Immediate behavioral check-in required. Discuss external blockers or engagement."
+  },
+  {
+    "student_id": "STD_490",
+    "risk_label": "needs_attention",
+    "risk_score": 72,
+    "top_factors": ["High Inactivity", "Low Attendance"],
+    "recommendation": "Immediate behavioral check-in required. Discuss external blockers or engagement."
+  }
+]
